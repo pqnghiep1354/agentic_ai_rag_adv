@@ -118,7 +118,7 @@ curl http://localhost:8000/health
 
 - **Frontend**: http://localhost:5173
 - **Backend API Docs**: http://localhost:8000/docs
-- **Neo4j Browser**: http://localhost:7474 (user: neo4j, pass: ragpassword123)
+- **Neo4j Browser**: http://localhost:7474 (user: neo4j, password: the `NEO4J_PASSWORD` value from your env file, see Setup)
 - **Qdrant Dashboard**: http://localhost:6333/dashboard
 
 ## 📁 Cấu Trúc Dự Án
